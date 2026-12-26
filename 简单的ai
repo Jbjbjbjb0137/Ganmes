@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>简单 AI</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%235865f2'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='Arial' font-size='25' font-weight='700' fill='white'%3EAI%3C/text%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="chat-app">
+      <header>
+        <div class="brand">
+          <span class="logo">AI</span>
+          <div>
+            <h1>简单 AI</h1>
+            <p><span class="status"></span> 在线</p>
+          </div>
+        </div>
+        <button id="clearButton" class="clear-button" type="button" title="清空聊天">清空</button>
+      </header>
+
+      <section id="messages" class="messages" aria-live="polite">
+        <div class="message bot">
+          <div class="avatar">AI</div>
+          <div class="bubble">你好！我是一个简单的网页 AI，可以和你聊天。试着问我“你好”、天气或写一个计划。</div>
+        </div>
+      </section>
+
+      <form id="chatForm" class="composer">
+        <input id="messageInput" type="text" placeholder="输入消息..." autocomplete="off" aria-label="消息" />
+        <button type="submit" aria-label="发送">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M3.4 20.2 21 12 3.4 3.8l-.4 6.4 11.4 1.8-11.4 1.8.4 6.4Z" />
+          </svg>
+        </button>
+      </form>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
